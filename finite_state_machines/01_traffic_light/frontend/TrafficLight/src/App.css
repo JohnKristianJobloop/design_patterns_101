@@ -1,0 +1,85 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.page h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+.subheading {
+  font-size: 1.1rem;
+  margin: 0;
+  color: #a0aec0;
+}
+
+/* --- Traffic light housing --- */
+
+.housing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  background: #2d3748;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 3px solid #4a5568;
+}
+
+/* --- Bulb --- */
+
+.bulb {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--inactive-color);
+  transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.bulb[data-color="red"]    { --active-color: #e53e3e; --inactive-color: #4a1414; }
+.bulb[data-color="green"]  { --active-color: #38a169; --inactive-color: #143d1e; }
+.bulb[data-color="yellow"] { --active-color: #d69e2e; --inactive-color: #3d2c0e; }
+
+.bulb.active {
+  background-color: var(--active-color);
+  box-shadow: 0 0 24px 8px var(--active-color);
+}
+
+/* --- Controls --- */
+
+.advance-button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background: #4a5568;
+  color: #e2e8f0;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.advance-button:hover {
+  background: #718096;
+}
+
+/* --- Info panel --- */
+
+.info-panel {
+  background: #2d3748;
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  color: #a0aec0;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.info-panel p {
+  margin: 0;
+}
