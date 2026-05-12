@@ -1,0 +1,173 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.page h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+/* --- Cart --- */
+
+.cart {
+  width: 100%;
+  max-width: 540px;
+  background: #2d3748;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+}
+
+.cart h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.cart-table th {
+  text-align: left;
+  padding: 0.4rem 0.5rem;
+  color: #718096;
+  font-weight: 500;
+  border-bottom: 1px solid #4a5568;
+}
+
+.cart-table td {
+  padding: 0.5rem;
+  color: #e2e8f0;
+}
+
+.cart-table tfoot td {
+  border-top: 1px solid #4a5568;
+  padding-top: 0.75rem;
+  font-size: 1rem;
+}
+
+/* --- Payment methods --- */
+
+.payment-methods {
+  width: 100%;
+  max-width: 540px;
+}
+
+.payment-methods h2 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1rem;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.method-selector {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.method-btn {
+  padding: 0.6rem 1.25rem;
+  font-size: 0.95rem;
+  background: #2d3748;
+  color: #e2e8f0;
+  border: 2px solid #4a5568;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.method-btn:hover {
+  background: #4a5568;
+}
+
+.method-btn.active {
+  background: #276749;
+  border-color: #38a169;
+  color: #9ae6b4;
+}
+
+.method-detail {
+  margin: 0.75rem 0 0 0;
+  font-size: 0.88rem;
+  color: #718096;
+}
+
+/* --- Pay button --- */
+
+.pay-btn {
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #276749;
+  color: #c6f6d5;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.pay-btn:hover {
+  background: #2f855a;
+}
+
+/* --- Result --- */
+
+.result {
+  width: 100%;
+  max-width: 540px;
+  background: #2d3748;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.result p {
+  margin: 0;
+}
+
+.result-status {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.result.approved .result-status { color: #68d391; }
+.result.completed .result-status { color: #68d391; }
+.result.pending .result-status { color: #f6ad55; }
+.result.declined .result-status { color: #fc8181; }
+
+.result-id {
+  font-size: 0.85rem;
+  color: #718096;
+}
+
+/* --- Info panel --- */
+
+.info-panel {
+  background: #2d3748;
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  color: #a0aec0;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.info-panel p {
+  margin: 0;
+}

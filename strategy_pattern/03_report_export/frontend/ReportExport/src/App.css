@@ -1,0 +1,137 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.page h1 {
+  font-size: 2rem;
+  margin: 0;
+  color: #e2e8f0;
+}
+
+/* --- Controls --- */
+
+.controls {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+  max-width: 900px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.control-group h3 {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.strategy-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.strategy-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  background: #2d3748;
+  color: #e2e8f0;
+  border: 2px solid #4a5568;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.strategy-btn:hover {
+  background: #4a5568;
+}
+
+.strategy-btn.active {
+  background: #44337a;
+  border-color: #805ad5;
+  color: #d6bcfa;
+}
+
+/* --- Report output --- */
+
+.report-output {
+  width: 100%;
+  max-width: 900px;
+  background: #2d3748;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.output-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  background: #1a202c;
+  font-size: 0.85rem;
+  color: #718096;
+  border-bottom: 1px solid #4a5568;
+}
+
+.record-count {
+  background: #44337a;
+  color: #d6bcfa;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+}
+
+.text-preview {
+  margin: 0;
+  padding: 1.25rem;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.85rem;
+  color: #a0aec0;
+  overflow-x: auto;
+  white-space: pre;
+  line-height: 1.6;
+}
+
+/* --- Data table (table export) --- */
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 0.6rem 1rem;
+  background: #1a202c;
+  color: #a0aec0;
+  font-weight: 500;
+  border-bottom: 1px solid #4a5568;
+}
+
+.data-table td {
+  padding: 0.6rem 1rem;
+  color: #e2e8f0;
+  border-bottom: 1px solid #2d3748;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover td {
+  background: #374151;
+}
